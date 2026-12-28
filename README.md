@@ -18,22 +18,37 @@ You can:
 
 
 
+
+
+
 How to compile and run the program
 
+
 Open Visual Studio Code.
+
 Create a new file.
+
 Save it as expense_manager.c.
+
 Copy and paste the C program into the file.
+
 In Visual Studio Code, select:
+
 Terminal → New Terminal
+
 Compile the program  : gcc expense_manager.c 
+
 Run the program: .\a.exe
+
 Follow the menu displayed on the screen and enter your choices to manage expenses.
 
 
 
 
+
+
 Sample input and output:
+
 
 Enter budget for Food: 3000
 Enter budget for Transport: 1000
