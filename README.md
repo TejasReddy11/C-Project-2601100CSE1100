@@ -3,10 +3,15 @@
 What the project does:
 
 The Daily Expense Categorizer & Budget Guard is a C programming project used to record and manage daily expenses.
+
 You can:
+
 1.Set budgets for Food, Transport, Study and Personal, and add new categories
+
 2.Record expenses with a title, category, amount and day (1-31)
+
 3.View all recorded expenses
+
 4.See the amount spent and remaining in each category, with a warning.
 
 
